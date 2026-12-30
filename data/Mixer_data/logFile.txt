@@ -1,0 +1,116 @@
+
+hpeesofsim (*) 631.update0.1 Sep  8 2025, MINT version 5
+    (64-bit windows built: Mon Sep 08, 2025 20:46:19 -0700)
+
+***** Simulation started at Thu Dec 24 05:34:43 2026
+      Running on host: "DESKTOP-3JVEAUC"
+      In Directory: "C:\Users\houssam\Desktop\seit\s3\Électronique analogique avancée et CAO\cao_ULP_wrk\data"
+      Process ID: 6124
+
+
+DC DC1[1] <cao_ULP_lib:Mixer:schematic>  
+.
+DC convergence achieved in 73 iterations.
+
+HB HB1[1] <cao_ULP_lib:Mixer:schematic>
+    Number of tones:   1.
+    Number of frequencies:   6.
+    Number of time samples:  16.
+    Number of HB equations (problem size): 484.
+    Auto mode: on.
+    Convergence mode: Auto.
+    Linear solver: direct.
+------------------------------------------------------------------------------
+Newton solver:					
+Iter	KCL residual	Damp %	Sol update
+------------------------------------------------------------------------------
+0.0*	45.1625 mA  	100.0             
+1.0 	17.03 mA    	100.0	10.0508 mV   
+1.1 	11.565 mA   	100.0	6.72522 mV   
+1.2*	8.82128 mA  	100.0	22.621 mV    
+2.0 	2.91322 mA  	100.0	6.64581 mV   
+2.1 	1.8089 mA   	100.0	4.49325 mV   
+2.2 	1.2398 mA   	100.0	3.27507 mV   
+2.3 	888.883 uA  	100.0	2.43878 mV   
+2.4 	653.477 uA  	100.0	1.835 mV     
+2.5 	487.884 uA  	100.0	1.39027 mV   
+2.6 	367.933 uA  	100.0	1.05844 mV   
+2.7 	279.356 uA  	100.0	841.845 uV   
+2.8 	213.139 uA  	100.0	673.163 uV   
+2.9 	163.665 uA  	100.0	536.582 uV   
+2.10 	125.985 uA  	100.0	426.367 uV   
+2.11 	97.0943 uA  	100.0	337.89 uV    
+2.12 	74.8794 uA  	100.0	267.069 uV   
+2.13 	57.766 uA   	100.0	210.534 uV   
+2.14 	44.5671 uA  	100.0	165.56 uV    
+2.15 	34.3806 uA  	100.0	129.898 uV   
+2.16*	26.5297 uA  	100.0	455.137 uV   
+3.0 	123.332 nA  	100.0	2.43374 uV   
+3.1 	1.17059 nA  	100.0	21.401 nV    
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+Q4.c                    3.710e-04       >       1.053e-06
+Q6.c                    3.710e-04       >       1.053e-06
+Q3.c                    3.710e-04       >       1.053e-06
+Q5.c                    3.710e-04       >       1.053e-06
+IFN                     3.601e-04       >       1.052e-06
+
+o Number of waveforms violating the HB truncation error check:
+        28 out of 34 waveforms.
+o Estimated max HB truncation error: 3.710e-04 @ waveform Q4.c .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.053e-06 for this waveform.
+o A time-domain plot of the CP waveform may show the error as 
+  Gibbs ripples.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+HB HB1[1] <cao_ULP_lib:Mixer:schematic>
+    Number of tones:   3.
+    Number of frequencies:   104.
+    Number of time samples:  512.
+    Number of HB equations (problem size): 9108.
+    Auto mode: on.
+    Convergence mode: Auto.
+    Linear solver: Krylov (GS_GMRES) iters=150 loose=50.
+    Preconditioner: DCP.
+    The general solver is used for HB Krylov preconditioning.
+------------------------------------------------------------------------------
+Newton solver:					Linear solver:
+Iter	KCL residual	Damp %	Sol update	Iters	Residual
+------------------------------------------------------------------------------
+0 	426.958 uA  	100.0             
+1 	265.95 uA   	100.0	111.363 mV  	  3	9.514e-02   
+2 	24.6895 uA  	100.0	15.3123 mV  	  3	6.718e-02   
+3 	157.236 nA  	100.0	2.02521 mV  	  6	3.895e-03   
+4 	172.544 pA  	100.0	16.001 uV   	  8	6.395e-04   
+5 	157.956 fA  	100.0	14.0748 nV  	  9	4.423e-04   
+An HB truncation error may be present.
+o The HB truncation error is due to using a finite order 
+  (number of harmonics) in the representation of the
+  circuit signals.
+
+Waveform                Trunc error             Tolerance
+---------------------------------------------------------
+Q5.b                    1.244e-06       >       1.053e-06
+Q4.b                    1.244e-06       >       1.053e-06
+Q3.b                    1.232e-06       >       1.053e-06
+Q6.b                    1.213e-06       >       1.053e-06
+Q3.c                    1.116e-06       >       1.052e-06
+
+o Number of waveforms violating the HB truncation error check:
+        6 out of 34 waveforms.
+o Estimated max HB truncation error: 1.244e-06 @ waveform Q5.b .
+o The maximal HB truncation error estimate is greater than the 
+  achieved tolerance of 1.053e-06 for this waveform.
+o To reduce the error, increase the order (number of harmonics) 
+  and re-simulate.
+
+Resource usage:
+  Total stopwatch time     =     1.10 seconds.
+

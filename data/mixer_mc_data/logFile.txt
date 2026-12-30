@@ -1,0 +1,1101 @@
+
+hpeesofsim (*) 631.update0.1 Sep  8 2025, MINT version 5
+    (64-bit windows built: Mon Sep 08, 2025 20:46:19 -0700)
+
+***** Simulation started at Fri Dec 25 04:24:06 2026
+      Running on host: "DESKTOP-3JVEAUC"
+      In Directory: "C:\Users\houssam\Desktop\seit\s3\Électronique analogique avancée et CAO\cao_ULP_wrk\data"
+      Process ID: 13304
+
+
+YIELD Yield1[1] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=(0->250)
+    Statistical variables defined: Process=13, Mismatch=0, Spice=0
+    Statistical variables used: Process=13, Mismatch=0, Spice=0
+    Statistical analysis 'Yield1': seed=1798169047
+Yield1: Seed = 135198713
+
+DC Yield1[1].DC1[0] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=0 
+.
+DC convergence achieved in 73 iterations.
+*******************
+  Current Yield(%):   0.00%
+  Trial# 0     of 250  
+
+DC Yield1[1].DC1[1] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=1 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[2] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=2 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[3] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=3 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[4] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=4 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[5] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=5 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[6] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=6 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[7] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=7 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[8] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=8 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[9] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=9 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[10] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=10 
+.
+DC convergence achieved in 71 iterations.
+*******************
+  Current Yield(%): 100.00%
+  Trial# 10    of 250  
+
+DC Yield1[1].DC1[11] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=11 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[12] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=12 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[13] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=13 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[14] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=14 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[15] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=15 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[16] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=16 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[17] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=17 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[18] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=18 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[19] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=19 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[20] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=20 
+.
+DC convergence achieved in 73 iterations.
+*******************
+  Current Yield(%):  95.00%
+  Trial# 20    of 250  
+
+DC Yield1[1].DC1[21] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=21 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[22] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=22 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[23] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=23 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[24] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=24 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[25] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=25 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[26] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=26 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[27] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=27 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[28] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=28 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[29] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=29 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[30] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=30 
+.
+DC convergence achieved in 74 iterations.
+*******************
+  Current Yield(%):  96.67%
+  Trial# 30    of 250  
+
+DC Yield1[1].DC1[31] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=31 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[32] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=32 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[33] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=33 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[34] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=34 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[35] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=35 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[36] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=36 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[37] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=37 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[38] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=38 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[39] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=39 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[40] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=40 
+.
+DC convergence achieved in 75 iterations.
+*******************
+  Current Yield(%):  95.00%
+  Trial# 40    of 250  
+
+DC Yield1[1].DC1[41] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=41 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[42] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=42 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[43] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=43 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[44] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=44 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[45] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=45 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[46] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=46 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[47] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=47 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[48] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=48 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[49] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=49 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[50] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=50 
+.
+DC convergence achieved in 74 iterations.
+*******************
+  Current Yield(%):  96.00%
+  Trial# 50    of 250  
+
+DC Yield1[1].DC1[51] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=51 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[52] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=52 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[53] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=53 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[54] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=54 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[55] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=55 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[56] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=56 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[57] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=57 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[58] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=58 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[59] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=59 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[60] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=60 
+.
+DC convergence achieved in 73 iterations.
+*******************
+  Current Yield(%):  95.00%
+  Trial# 60    of 250  
+
+DC Yield1[1].DC1[61] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=61 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[62] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=62 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[63] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=63 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[64] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=64 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[65] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=65 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[66] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=66 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[67] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=67 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[68] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=68 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[69] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=69 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[70] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=70 
+.
+DC convergence achieved in 73 iterations.
+*******************
+  Current Yield(%):  95.71%
+  Trial# 70    of 250  
+
+DC Yield1[1].DC1[71] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=71 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[72] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=72 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[73] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=73 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[74] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=74 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[75] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=75 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[76] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=76 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[77] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=77 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[78] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=78 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[79] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=79 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[80] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=80 
+.
+DC convergence achieved in 71 iterations.
+*******************
+  Current Yield(%):  95.00%
+  Trial# 80    of 250  
+
+DC Yield1[1].DC1[81] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=81 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[82] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=82 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[83] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=83 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[84] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=84 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[85] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=85 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[86] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=86 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[87] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=87 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[88] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=88 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[89] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=89 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[90] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=90 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  95.56%
+  Trial# 90    of 250  
+
+DC Yield1[1].DC1[91] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=91 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[92] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=92 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[93] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=93 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[94] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=94 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[95] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=95 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[96] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=96 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[97] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=97 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[98] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=98 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[99] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=99 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[100] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=100 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  96.00%
+  Trial# 100   of 250  
+
+DC Yield1[1].DC1[101] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=101 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[102] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=102 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[103] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=103 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[104] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=104 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[105] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=105 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[106] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=106 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[107] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=107 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[108] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=108 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[109] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=109 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[110] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=110 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  96.36%
+  Trial# 110   of 250  
+
+DC Yield1[1].DC1[111] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=111 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[112] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=112 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[113] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=113 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[114] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=114 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[115] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=115 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[116] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=116 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[117] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=117 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[118] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=118 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[119] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=119 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[120] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=120 
+.
+DC convergence achieved in 73 iterations.
+*******************
+  Current Yield(%):  96.67%
+  Trial# 120   of 250  
+
+DC Yield1[1].DC1[121] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=121 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[122] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=122 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[123] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=123 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[124] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=124 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[125] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=125 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[126] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=126 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[127] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=127 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[128] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=128 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[129] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=129 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[130] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=130 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  96.92%
+  Trial# 130   of 250  
+
+DC Yield1[1].DC1[131] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=131 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[132] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=132 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[133] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=133 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[134] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=134 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[135] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=135 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[136] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=136 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[137] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=137 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[138] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=138 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[139] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=139 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[140] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=140 
+.
+DC convergence achieved in 74 iterations.
+*******************
+  Current Yield(%):  97.14%
+  Trial# 140   of 250  
+
+DC Yield1[1].DC1[141] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=141 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[142] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=142 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[143] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=143 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[144] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=144 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[145] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=145 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[146] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=146 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[147] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=147 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[148] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=148 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[149] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=149 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[150] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=150 
+.
+DC convergence achieved in 70 iterations.
+*******************
+  Current Yield(%):  97.33%
+  Trial# 150   of 250  
+
+DC Yield1[1].DC1[151] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=151 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[152] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=152 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[153] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=153 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[154] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=154 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[155] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=155 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[156] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=156 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[157] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=157 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[158] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=158 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[159] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=159 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[160] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=160 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  97.50%
+  Trial# 160   of 250  
+
+DC Yield1[1].DC1[161] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=161 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[162] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=162 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[163] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=163 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[164] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=164 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[165] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=165 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[166] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=166 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[167] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=167 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[168] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=168 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[169] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=169 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[170] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=170 
+.
+DC convergence achieved in 75 iterations.
+*******************
+  Current Yield(%):  97.65%
+  Trial# 170   of 250  
+
+DC Yield1[1].DC1[171] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=171 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[172] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=172 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[173] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=173 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[174] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=174 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[175] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=175 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[176] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=176 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[177] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=177 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[178] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=178 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[179] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=179 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[180] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=180 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  97.78%
+  Trial# 180   of 250  
+
+DC Yield1[1].DC1[181] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=181 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[182] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=182 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[183] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=183 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[184] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=184 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[185] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=185 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[186] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=186 
+.
+DC convergence achieved in 68 iterations.
+
+DC Yield1[1].DC1[187] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=187 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[188] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=188 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[189] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=189 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[190] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=190 
+.
+DC convergence achieved in 72 iterations.
+*******************
+  Current Yield(%):  97.89%
+  Trial# 190   of 250  
+
+DC Yield1[1].DC1[191] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=191 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[192] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=192 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[193] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=193 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[194] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=194 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[195] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=195 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[196] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=196 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[197] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=197 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[198] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=198 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[199] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=199 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[200] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=200 
+.
+DC convergence achieved in 71 iterations.
+*******************
+  Current Yield(%):  98.00%
+  Trial# 200   of 250  
+
+DC Yield1[1].DC1[201] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=201 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[202] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=202 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[203] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=203 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[204] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=204 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[205] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=205 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[206] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=206 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[207] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=207 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[208] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=208 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[209] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=209 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[210] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=210 
+.
+DC convergence achieved in 74 iterations.
+*******************
+  Current Yield(%):  98.10%
+  Trial# 210   of 250  
+
+DC Yield1[1].DC1[211] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=211 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[212] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=212 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[213] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=213 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[214] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=214 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[215] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=215 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[216] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=216 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[217] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=217 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[218] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=218 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[219] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=219 
+.
+DC convergence achieved in 69 iterations.
+
+DC Yield1[1].DC1[220] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=220 
+.
+DC convergence achieved in 74 iterations.
+*******************
+  Current Yield(%):  98.18%
+  Trial# 220   of 250  
+
+DC Yield1[1].DC1[221] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=221 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[222] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=222 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[223] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=223 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[224] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=224 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[225] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=225 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[226] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=226 
+.
+DC convergence achieved in 75 iterations.
+
+DC Yield1[1].DC1[227] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=227 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[228] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=228 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[229] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=229 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[230] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=230 
+.
+DC convergence achieved in 74 iterations.
+*******************
+  Current Yield(%):  98.26%
+  Trial# 230   of 250  
+
+DC Yield1[1].DC1[231] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=231 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[232] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=232 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[233] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=233 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[234] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=234 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[235] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=235 
+.
+DC convergence achieved in 73 iterations.
+
+DC Yield1[1].DC1[236] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=236 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[237] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=237 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[238] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=238 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[239] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=239 
+.
+DC convergence achieved in 74 iterations.
+
+DC Yield1[1].DC1[240] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=240 
+.
+DC convergence achieved in 73 iterations.
+*******************
+  Current Yield(%):  98.33%
+  Trial# 240   of 250  
+
+DC Yield1[1].DC1[241] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=241 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[242] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=242 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[243] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=243 
+.
+DC convergence achieved in 70 iterations.
+
+DC Yield1[1].DC1[244] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=244 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[245] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=245 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[246] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=246 
+.
+DC convergence achieved in 71 iterations.
+
+DC Yield1[1].DC1[247] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=247 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[248] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=248 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[249] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=249 
+.
+DC convergence achieved in 72 iterations.
+
+DC Yield1[1].DC1[250] <cao_ULP_lib:mixer_mc:schematic>  mcTrial=250 
+.
+DC convergence achieved in 69 iterations.
+*******************
+  Current Yield(%):  98.40%
+  Trial# 250   of 250  
+
+Resource usage:
+  Total stopwatch time     =     0.97 seconds.
+

@@ -1,0 +1,71 @@
+; Top Design: "cao_ULP_lib:mixer_mc:schematic"
+; Netlisted using Hierarchy Policy: "Standard"
+
+Options ResourceUsage=yes UseNutmegFormat=no EnableOptim=no TopDesignName="cao_ULP_lib:mixer_mc:schematic" DcopOutputNodeVoltages=yes DcopOutputPinCurrents=yes DcopOutputAllSweepPoints=no DcopOutputDcopType=0
+model npn_upl BJT NPN=1 PNP=0 Is=1e-15 Bf=100 Vaf=50 Rb=30 Ohm Re=2 Ohm Rc=20 Ohm Cje=80 fF Cjc=40 fF Tf=15 psec Lateral=0 RbModel=0 Approxqb=1 
+"npn_upl":Q1  CP BRFP EP Area=1 Mode=1 Noise=yes 
+"npn_upl":Q2  CN BRFN N__14 Area=1 Mode=1 Noise=yes 
+"npn_upl":Q3  IFP BLOP CP Area=1 Mode=1 Noise=yes 
+"npn_upl":Q4  IFN BLON CP Area=1 Mode=1 Noise=yes 
+"npn_upl":Q6  IFN BLOP CN Area=1 Mode=1 Noise=yes 
+"npn_upl":Q8  NREF NREF 0 Area=1 Mode=1 Noise=yes 
+"npn_upl":Q7  TAIL NREF 0 Area=10 Mode=1 Noise=yes 
+"npn_upl":Q5  IFP BLON CN Area=1 Mode=1 Noise=yes 
+R:Re1  EP TAIL R=100 Ohm stat{ uniform +/- 5 % } Noise=yes 
+R:RL1  N__4 IFP R=1.2 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:Rref  N__4 NREF R=16 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:Rrf_b  N__6 0 R=140 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:Rlo_t  N__4 N__7 R=25 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:Rrf_t  N__4 N__6 R=62 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:Re2  N__14 TAIL R=100 Ohm stat{ uniform +/- 5 % } Noise=yes 
+R:RL2  N__4 IFN R=1.2 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:Rlo_b  N__7 0 R=75 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:RbLO1  N__7 BLOP R=5 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:RbLO2  N__7 BLON R=5 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:RbRF2  N__6 BRFN R=5 kOhm stat{ uniform +/- 5 % } Noise=yes 
+R:RbRF1  N__6 BRFP R=5 kOhm stat{ uniform +/- 5 % } Noise=yes 
+C:Cref  NREF 0 C=5 pF 
+C:Clo  N__7 0 C=10 pF 
+C:Crf  N__6 0 C=10 pF 
+V_Source:Vdd  N__4 0 Type="V_DC" Vdc=1.8 V SaveCurrent=1 
+DC:DC1 StatusLevel=2 DevOpPtLevel=0 UseFiniteDiff=no PrintOpPoint=no Restart=1 \
+OutputPlan="DC1_Output" 
+
+OutputPlan:DC1_Output \
+      Type="Output" \
+      UseNodeNestLevel=yes \
+      NodeNestLevel=2 \
+      UseEquationNestLevel=yes \
+      EquationNestLevel=2 \
+      UseSavedEquationNestLevel=yes \
+      SavedEquationNestLevel=2 \
+      UseDeviceCurrentNestLevel=no \
+      DeviceCurrentNestLevel=0 \
+      DeviceCurrentDeviceType="All" \
+      DeviceCurrentSymSyntax=yes \
+      UseCurrentNestLevel=yes \
+      CurrentNestLevel=999 \
+      UseDeviceVoltageNestLevel=no \
+      DeviceVoltageNestLevel=0 \
+      DeviceVoltageDeviceType="All"
+
+
+flo=878 MHz
+
+frf=868 MHz
+
+PLO=-15
+
+Prf=-30
+C:C1  N__16 BLOP C=10 pF 
+C:C2  N__17 BRFP C=10 pF 
+C:C3  N__18 BLON C=10 pF 
+R:R1  0 N__19 R=50 Ohm Noise=yes 
+C:C4  N__19 BRFN C=10 pF 
+
+frf2=869 MHz
+Port:"LO+"  N__16 0 Num=1 Z=50 Ohm P[1]=polar(dbmtow(PLO),0) Freq[1]=flo    Noise=yes Pac=polar(dbmtow(0),0) 
+Port:"LO-"  N__18 0 Num=2 Z=50 Ohm P[1]=polar(dbmtow(PLO),180) Freq[1]=flo    Noise=yes Pac=polar(dbmtow(0),0) 
+Port:PORT4  N__17 0 Num=3  Z=50 Ohm  Freq[1]=frf Freq[2]=frf2    P[1]=polar(dbmtow(Prf),0) P[2]=polar(dbmtow(Prf),0) Noise=yes Pac=polar(dbmtow(0),0) 
+Yield:Yield1  NumIters=250 MaxTrials=1000 PPT_Mode="none" ShadowModelType="none" SaveSolns=yes SaveSpecs=no SaveRandVars=no UpdateDataset=no SaveAllIterations=yes UseAllSpecs=yes StatusLevel=2 Enable=yes StartTrial=0 StopTrial=-1 StatVariations=yes ProcessVariations=yes MismatchVariations=no 
+YieldSpec:Spec1  Expr="DC.TAIL" SimInstanceName="DC1" Min=0.2 

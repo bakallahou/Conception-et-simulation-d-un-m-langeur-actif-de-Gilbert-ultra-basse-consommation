@@ -1,0 +1,4 @@
+INCLUDE $HPEESOF_DIR/oalibs/analog_rf.defs
+INCLUDE $HPEESOF_DIR/oalibs/dsp.defs
+DEFINE cao_ULP_lib cao_ULP_lib
+ASSIGN cao_ULP_lib libMode shared
